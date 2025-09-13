@@ -1,0 +1,224 @@
+import math
+
+PI = math.pi
+print("" 
+    "a - pp figur plaskich " 
+    "b - pp brył " 
+    "c - objętość brył " 
+    "d - obwód figur płaskich " 
+    "e - warunki budowy trókąta " 
+    "f - inne" \
+    "")
+inp = input("a / b / c / d / e / f?")
+if "a" == inp:
+    print('''
+        a - pp kwadatu
+        b - pp prostokata
+        c - pp równoległoboku
+        d - pp trapezu
+        e - pp trójkąta
+        f - pp trójkąta równobocznego
+        g - pp koła
+        h - pp rombu 
+        i - pp rombu 2
+    ''')
+    inp = input("? ")
+    if inp == "a":
+        a = float(input("a = "))
+        print(f"ppKwadratu o boku {a} = {a**2}")
+    elif inp == "b":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        print(f"ppProstokąta o bokach a={a} b={b} = {a*b}") 
+    elif inp == "c":
+        a = float(input("a = "))
+        h = float(input("h = "))
+        print(f"pp równoległoboku o bokach a={a} h={h} = {a*h}")
+    elif inp == "d":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        h = float(input("h = "))
+        print(f"pp trapezu dla a={a} b={b} h={h} = {(a+b)*h/2}")
+    elif inp == "e":
+        a = float(input("a = "))
+        h = float(input("h = "))
+        print(f"pp trókąta dla a={a} h={h} = {a*h/2}")
+    elif inp == "f":
+        a = float(input("a = "))
+        b = math.sqrt(3)
+        print(f"pp trókąta równobocznego dla a={a} = {a**2*b/4}")
+    elif inp == "g":
+        r = float(input("r = "))
+        print(f"pp koła dla r={r} = {PI*r**2}")
+    elif inp == "h":
+        a = float(input("a = "))
+        h = float(input("h = "))
+        print(f"pp rombu dla a={a} h={h} = {a*h}")
+    elif inp == "i":
+        e = float(input("e = "))
+        f = float(input("f = "))
+        print(f"pp rombu 2 dla e={e} f={f} = {e*f/2}")
+
+        
+
+elif "b" == inp:
+    print('''
+        a - pp szescianu
+        b - pp prostoadloscianu
+         c - pp graniastosłupa
+        d - pp ostrosłupa
+        e - pp walca
+        f - pp stożka
+        g - pp kuli
+    ''')
+    inp = input("?")
+    if inp == "a":
+        a = float(input("a = "))
+        print(f"ppSzecianu dla a={a} = {a**2*6}")    
+    elif inp == "b":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        c = float(input("c = "))
+        print(f"pp Prostopadłościanu dla a={a} b={b} c={c} = {2*a*b + 2*a*c + 2*b*c}")
+    elif inp == "c":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        c = float(input("c = "))
+        pp = 2 * a * b
+        pb = 4 * b * c
+        print (f"pp Graniastosłupu dla a={a} b={b} c={c} pp={pp} pb={pb} = {2*pp + pb}")
+    elif inp == "d":
+        a = float(input("a = "))
+        c = float(input("c = "))
+        pp = a**2
+        pb = a*c/2*4
+        print(f"pp Ostrosłupu dla a={a} c={c} pp={pp} pb{pb} = {pp+pb}")
+    elif inp == "e":
+        r = float(input("r = "))
+        H = float(input("H = "))
+        print(f"pp walca dla r={r} H={H} = {2*PI*r**2 + 2*PI*r*H}")
+    elif inp == "f":
+        r = float(input("r = "))
+        l = float(input("l = "))
+        print(f"pp stożka dla r={r} l={l} = {PI*r**2 + PI*r*l}")
+    elif inp == "g":
+        r = float(input("a = "))
+        print(f"pp kuli dla r={r} = {4*PI*r**2}")
+elif "c" == inp:
+    print('''
+        a - objętość sześcianu
+        b - objętość prostoadłoscianu
+        c - objętość graniastosłupa
+        d - objętość ostrosłupa
+        e - objętość walca
+        f - objętość stożka
+        g - objętość kuli
+    ''') 
+    inp = input("?")
+    if inp == "a":
+        a = float(input("a = "))
+        print(f"objętość sześcianu dla a={a} = {a**3}")
+    elif inp == "b":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        c = float(input("c = "))
+        print(f"objętość prostopadłościanu dla a={a} b={b} c={c} = {a*b*c}")
+    elif inp == "c":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        H = float(input("H = "))
+        pp = a*b*2
+        print(f"objętość graniastosłupu dla a={a} b={b} H={H} pp={pp} = {pp*H}")
+    elif inp == "d":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        H = float(input("H = "))
+        pp = a*b
+        print(f"objętość ostrosłupa dla a={a} b={b} H={H} pp={pp} = {pp*H/3}")
+    elif inp == "e":
+        r = float(input("r = "))
+        H = float(input("H = "))
+        print(f"objętość walca dla r={r} H={H} = {PI*r**2*H}")
+    elif inp == "f":
+        r = float(input("r = "))
+        H = float(input("H = "))
+        print(f"objętośc stożka dla r={r} H={H} = {PI*r**2*H/3}")
+    elif inp == "g":
+        r = float(input("r = "))
+        print(f"objętość kuli dla r={r} = {4/3*PI*r**3}")
+elif "d" == inp:
+    print('''
+        a - obwód kwadatu
+        b - obwód prostokata
+        c - obwód równoległoboku
+        d - obwód trapezu
+        e - obwód trójkąta
+        f - obwód trójkąta równobocznego
+        g - obwód koła
+        h - obwód rombu
+    ''')
+    inp = input("?")
+    if inp == "a":
+        a = float(input("a = "))
+        print(f"obwód kwadratu o boku a={a} = {4*a}")
+    elif inp == "b":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        print(f"obwód prostokąta o bokach a={a} b={b} = {2*a + 2*b}")
+    elif inp == "c":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        print(f"obwód równoległoboku o bokach a={a} b={b} = {2*a + 2*b}")
+    elif inp == "d":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        c = float(input("c = "))
+        d = float(input("d = "))
+        print(f"obwód trapezu o bokach a={a} b={b} c={c} d={d} = {a + b + c + d}")
+    elif inp == "e":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        c = float(input("c = "))
+        print(f"obwód trókąta o bokach a={a} b={b} c={c} = {a + b + c}")
+    elif inp == "f":
+        a = float(input("a = "))
+        print(f"obwód trókąta równobocznego o boku a={a} = {3*a}")
+    elif inp == "g":
+        r = float(input("r = "))
+        print(f"obwód koła dla r={r} = {2*PI*r}")
+    elif inp == "h":
+        a = float(input("a = "))
+        print(f"obwód rombu o boku a={a} = {4*a}")
+elif inp == "e":
+    a = float(input("a = "))
+    b = float(input("b = "))
+    c = float(input("c = "))
+
+    if a + b > c and a + c > b and b + c > a:
+        print("da się zbudować trójkąt")
+    else:
+        print("nie da się zbudować trójkątu")
+
+elif "f" == inp:
+    print('''
+        a - wysokośc trójkąta równobocznego
+        b - przekątna kwadratu
+        c - twirdzenie Pitagorasa
+    ''')
+    inp = input("?")
+    if inp == "a":
+        a = float(input("a = "))
+        b = math.sqrt(3)
+        print(f"wysokość trójkąta równobocznego o podstawie a={a} = {a*b/2}")
+    elif inp == "b":
+        a = float(input("a = "))
+        b = math.sqrt(2)
+        print(f"przekątna kwadratu o boku a={a} = {a*b}")
+    elif inp == "c":
+        a = float(input("a = "))
+        b = float(input("b = "))
+        c = float(input("c = "))
+        print(f"twierdzenie pitagorasa o bokach a={a} b={b} c={c} = {a**2 + b**2 + c**2}")
+
+else:
+    print("Nie ma takiej komendy")
